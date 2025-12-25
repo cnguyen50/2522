@@ -1,0 +1,12 @@
+Best parts of communication with AI:
+- Aided in shaping the overall structure of the term project.
+- Quickly generated my jokes.txt file, without having me do it manually.
+- Helped me check my code for the COMP2522 style requirements.
+- Useful for "Teacher Mode" and walked me through implementation.
+- Refined my thought process and suggested clearer designs.
+- Helped me debug my code.
+
+Worst parts:
+- Would give me suggestions that weren't within the scope of the course.
+- Occasionally gave code that did not follow COMP2522 formatting conventions.
+- Sometimes gave logic that didn’t match how I wanted the game flow to behave.

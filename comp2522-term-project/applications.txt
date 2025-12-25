@@ -1,0 +1,31 @@
+lesson 1:   constructors in class DadJokeGame
+            coding conventions in class Joke
+            constants in class DadJokeGame
+
+lesson 2:   inheritance in class SimpleJoke
+            custom exception in class InvalidGuessException
+            validation methods in class Joke
+
+lesson 3:   polymorphism used in class DadJokeGame
+            substitution in class DadJokeGame
+            abstract class in class Joke
+            overriding in class SimpleJoke
+
+lesson 4:   interfaces in class DadJokeGame
+
+lesson 5:   collections in class DadJokeGame
+            arrays in class DadJokeGame
+
+lesson 6:   lambda expression in class DadJokeGame
+
+lesson 7:   method references in class DadJokeGame
+            nested class ScoreTracker inside class DadJokeGame
+            generics in class DadJokeGame
+
+lesson 8:   random number generation in class DadJokeGame
+
+lesson 9:   scanner for input in class DadJokeGame
+            file scanner in class DadJokeGame
+            try-with-resources in class DadJokeGame
+
+lesson 10:  streams, map and filter in class DadJokeGame
